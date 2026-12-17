@@ -46,7 +46,7 @@ If published on Tableau Public, add the link below:
 
 ##  Author
 **Sukanya Borthakur**  
-*Aspiring Data Analyst | Skilled in Power BI, Tableau, and SQL*  
+*Aspiring Data Analyst |Microsoft PL 900 certified| Skilled in Power platform, Tableau, and SQL*  
 [LinkedIn Profile](https://www.linkedin.com/in/
 sukanya-borthakur-48592220a)
 )
